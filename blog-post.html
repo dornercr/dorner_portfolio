@@ -7,50 +7,204 @@
 <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
-<nav class="bg-white border-b">
-<div class="max-w-6xl mx-auto px-6 py-4 flex justify-between">
+<!-- NAVBAR -->
 
-<a href="index.html">Home</a>
+<nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
 
-<div class="flex gap-6">
-<a href="resume.html">Resume</a>
-<a href="learning-resources.html">Learning Resources</a>
-<a href="blog-post.html">Blog Post</a>
+<div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<a href="index.html" class="font-semibold text-lg">
+Charles Dorner
+</a>
+
+<div class="flex gap-6 text-sm font-medium">
+<a href="index.html" class="hover:text-slate-900">Home</a>
+<a href="resume.html" class="hover:text-slate-900">Resume</a>
+<a href="learning-resources.html" class="hover:text-slate-900">Learning Resources</a>
+<a href="blog-post.html" class="hover:text-slate-900">Blog Post</a>
 </div>
 
 </div>
+
 </nav>
 
 
-<section class="max-w-4xl mx-auto py-20 px-6">
 
-<h1 class="text-3xl font-bold mb-6">
-Blog Post – Google Colab Learning Tool
+<!-- HERO -->
+
+<section class="bg-gradient-to-r from-slate-900 to-slate-700 text-white py-20">
+
+<div class="max-w-4xl mx-auto px-6">
+
+<h1 class="text-4xl md:text-5xl font-bold mb-6">
+Using Google Colab for Interactive Learning
 </h1>
 
-<p class="mb-6">
-Google Colab is a cloud-based Python environment that allows users to run code directly
-in a browser without installing software. The platform supports interactive notebooks
-that combine code, text explanations, and visual outputs.
+<p class="text-slate-300 text-lg max-w-2xl">
+A learner-facing activity demonstrating how cloud-based Python notebooks
+can support interactive programming instruction and hands-on exploration
+in educational environments.
 </p>
 
-<p class="mb-8">
-For this activity, I created a learner-facing notebook that allows students to interact
-with Python code and explore programming concepts directly in the browser.
+</div>
+
+</section>
+
+
+
+<!-- ARTICLE -->
+
+<section class="max-w-4xl mx-auto px-6 py-16 space-y-12">
+
+<!-- INTRO -->
+
+<div class="bg-white shadow-md rounded-lg p-8">
+
+<h2 class="text-2xl font-semibold mb-4">
+What is Google Colab?
+</h2>
+
+<p class="text-slate-700 leading-relaxed mb-4">
+Google Colab is a cloud-based programming environment that allows users
+to write and execute Python code directly in a web browser. Built on the
+Jupyter Notebook framework, Colab enables developers and students to
+combine code execution, written explanations, and visual outputs within
+a single interactive document.
+</p>
+
+<p class="text-slate-700 leading-relaxed">
+Because Colab runs entirely in the cloud, users do not need to install
+Python, libraries, or development tools locally. Instead, learners can
+open a notebook through a shared link and immediately begin running code
+cells and exploring programming concepts.
+</p>
+
+</div>
+
+
+
+<!-- WHY I CHOSE IT -->
+
+<div class="bg-white shadow-md rounded-lg p-8">
+
+<h2 class="text-2xl font-semibold mb-4">
+Why I Chose This Tool
+</h2>
+
+<p class="text-slate-700 leading-relaxed mb-4">
+Google Colab was selected because it provides an accessible platform
+for teaching programming and machine learning concepts through
+interactive experimentation. The notebook format allows instructors to
+combine instructional text, executable code, and visual outputs in a
+single environment.
+</p>
+
+<p class="text-slate-700 leading-relaxed">
+This structure encourages active learning. Students can read an
+explanation, execute the corresponding code, modify parameters, and
+observe results immediately. This interactive feedback loop makes
+complex programming concepts easier to understand and apply.
+</p>
+
+</div>
+
+
+
+<!-- EDUCATIONAL USE -->
+
+<div class="bg-white shadow-md rounded-lg p-8">
+
+<h2 class="text-2xl font-semibold mb-4">
+Educational Applications
+</h2>
+
+<p class="text-slate-700 leading-relaxed mb-4">
+In educational settings, Google Colab can support a wide range of
+learning activities including programming tutorials, data analysis
+exercises, and machine learning demonstrations. Instructors can create
+guided notebooks that walk students through step-by-step coding tasks
+while explaining the underlying concepts.
+</p>
+
+<p class="text-slate-700 leading-relaxed">
+Because notebooks are easily shared through a link, students can access
+course materials instantly without installing software. This reduces
+technical barriers and allows learners to focus on understanding the
+concepts rather than configuring development environments.
+</p>
+
+</div>
+
+
+
+<!-- NOTEBOOK CARD -->
+
+<div class="bg-white shadow-lg rounded-lg p-10 text-center">
+
+<h2 class="text-2xl font-semibold mb-4">
+Interactive Learning Activity
+</h2>
+
+<p class="text-slate-700 mb-8 max-w-2xl mx-auto">
+The notebook below demonstrates a learner-facing activity built with
+Google Colab. Students can open the notebook, execute Python code,
+experiment with programming concepts, and observe results directly in
+the browser.
 </p>
 
 <a
 href="https://colab.research.google.com/github/dornercr/studyguides/blob/main/dorner_cat531_m4p1.ipynb"
 target="_blank"
-class="inline-block bg-slate-900 text-white px-8 py-4 rounded-md">
+class="inline-block bg-slate-900 text-white px-10 py-4 rounded-md text-sm font-semibold shadow hover:bg-slate-700 transition">
 
-Open the Google Colab Learning Activity
+Launch the Google Colab Notebook
 
 </a>
 
+</div>
+
+
+
+<!-- REFLECTION -->
+
+<div class="bg-white shadow-md rounded-lg p-8">
+
+<h2 class="text-2xl font-semibold mb-4">
+Reflection
+</h2>
+
+<p class="text-slate-700 leading-relaxed">
+Developing this activity demonstrated how cloud-based notebooks can be
+used to support interactive learning in technical subjects such as
+programming and machine learning. The ability to combine explanations,
+code execution, and results in a single document creates an environment
+that encourages exploration and experimentation.
+</p>
+
+<p class="text-slate-700 leading-relaxed mt-4">
+Platforms such as Google Colab enable instructors to deliver
+high-quality technical instruction while minimizing setup barriers for
+students. As a result, these tools are widely used in modern data
+science education, machine learning courses, and collaborative research
+environments.
+</p>
+
+</div>
+
 </section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="bg-slate-900 text-white text-center py-6">
+
+<p>© 2026 Charles Dorner</p>
+
+</footer>
+
 
 </body>
 </html>
